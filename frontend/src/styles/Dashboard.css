@@ -1,0 +1,59 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Header */
+.dashboard-header {
+  height: 64px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dashboard-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #fee2e2;
+  color: #991b1b;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background: #fecaca;
+}
+
+/* Main content */
+.dashboard-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Section spacing */
+.dashboard-section {
+  margin-bottom: 28px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .dashboard-content {
+    padding: 16px;
+  }
+
+  .dashboard-header {
+    padding: 0 16px;
+  }
+}
